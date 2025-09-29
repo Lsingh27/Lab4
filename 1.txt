@@ -1,0 +1,7 @@
+void printHello(int n) {
+    if (n <= 0) {
+        return; // base case
+    }
+    System.out.println("Hello World");
+    printHello(n - 1); // recursive call
+}

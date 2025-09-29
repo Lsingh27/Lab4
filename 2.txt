@@ -1,0 +1,11 @@
+int sumMultiplesOf7(int n1, int n2) {
+    if (n1 > n2) {
+        return 0; // base case
+    }
+
+    if (n1 % 7 == 0) {
+        return n1 + sumMultiplesOf7(n1 + 1, n2);
+    } else {
+        return sumMultiplesOf7(n1 + 1, n2); // skip non-multiples
+    }
+}
